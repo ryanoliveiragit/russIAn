@@ -1,0 +1,43 @@
+{
+  "name": "my-mastra-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently \"mastra dev\" \"node src/mastra/audio-server.ts\"",
+    "build": "mastra build",
+    "start": "mastra start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^1.2.19",
+    "@ai-sdk/openai": "^1.3.22",
+    "@google-cloud/speech": "^7.1.0",
+    "@mastra/core": "^0.10.2",
+    "@mastra/libsql": "^0.10.1",
+    "@mastra/loggers": "^0.10.1",
+    "@mastra/memory": "^0.10.2",
+    "@mastra/rag": "^0.10.2",
+    "@mastra/voice-google": "^0.10.1",
+    "@mistralai/mistralai": "^1.7.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "google-tts-api": "^2.0.2",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.25.51"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "concurrently": "^9.1.2",
+    "mastra": "^0.10.2",
+    "typescript": "^5.8.3"
+  }
+}
